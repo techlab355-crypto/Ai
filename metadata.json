@@ -1,0 +1,7 @@
+{
+  "name": "Pro Editor AI",
+  "description": "Premium AI photo and video enhancement suite with granular detailing, 8K super-resolution, and studio-grade restoration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
